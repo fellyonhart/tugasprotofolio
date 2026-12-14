@@ -99,6 +99,7 @@ h4 {
   position: relative;
   color: rgba(var(--ink), 0.65);
   font-weight: 600;
+  transition: color 0.25s ease;
 }
 
 .nav-links a::after {
@@ -121,6 +122,17 @@ h4 {
 .nav-links a:hover::after,
 .nav-links a.active::after {
   transform: scaleX(1);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.pill:focus-visible,
+.projectcard:focus-within,
+.sertifikatcard:focus-within {
+  outline: 3px solid rgba(131, 215, 234, 0.75);
+  outline-offset: 4px;
 }
 
 .profile {
@@ -162,6 +174,22 @@ h4 {
   color: #fff;
   font-size: 0.875rem;
   font-weight: 600;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.portofolio:hover,
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(var(--ink), 0.16);
+}
+
+.btn:hover {
+  background: var(--dark);
+  color: #fff;
 }
 
 .btn {
@@ -268,6 +296,28 @@ h4 {
   border-radius: 999px;
   font-size: 0.875rem;
   font-weight: 600;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.bagian:hover,
+.hard:hover,
+.soft:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(var(--ink), 0.12);
+}
+
+.bagian:hover,
+.hard:hover {
+  background: rgba(131, 215, 234, 0.42);
+  color: var(--dark);
+}
+
+.soft:hover {
+  background: rgba(var(--ink), 0.14);
 }
 
 .bagian,
@@ -305,6 +355,28 @@ h4 {
   border-radius: 1rem;
   background: #fff;
   box-shadow: 0 12px 24px rgba(var(--ink), 0.08);
+  cursor: default;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.pill:hover {
+  transform: translateY(-5px);
+  border-color: rgba(131, 215, 234, 0.8);
+  box-shadow: 0 18px 32px rgba(var(--ink), 0.14);
+}
+
+.pill:hover .pill-icon {
+  color: var(--dark);
+  transform: scale(1.08);
+}
+
+.pill-icon {
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
 }
 
 .pill-icon {
@@ -379,6 +451,16 @@ h4 {
   background: var(--dark);
   color: #fff;
   cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.btn-send:hover {
+  transform: translateY(-2px);
+  background: var(--blue);
+  box-shadow: 0 10px 20px rgba(var(--ink), 0.18);
 }
 
 .footer {
@@ -423,6 +505,18 @@ h4 {
   justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 50%;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-3px);
+  border-color: var(--light);
+  background: var(--light);
+  color: var(--dark);
 }
 
 .footer-copy {
@@ -498,6 +592,30 @@ h4 {
   border-radius: 1rem;
   background: #fff;
   box-shadow: 0 14px 34px rgba(var(--ink), 0.1);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.projectcard:hover,
+.sertifikatcard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(131, 215, 234, 0.75);
+  box-shadow: 0 20px 38px rgba(var(--ink), 0.16);
+}
+
+.timelentext {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.timelentext:hover {
+  transform: translateY(-3px);
+  border-color: var(--blue);
+  box-shadow: 0 12px 28px rgba(var(--ink), 0.1);
 }
 
 .fotoproject {
