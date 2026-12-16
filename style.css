@@ -62,7 +62,7 @@ h4 {
 
 .pala,
 .header {
-  position: fixed;
+  position: sticky;
   inset: 0 0 auto;
   z-index: 10;
   background: rgba(255, 255, 255, 0.94);
@@ -124,24 +124,13 @@ h4 {
   transform: scaleX(1);
 }
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-.pill:focus-visible,
-.projectcard:focus-within,
-.sertifikatcard:focus-within {
-  outline: 3px solid rgba(131, 215, 234, 0.75);
-  outline-offset: 4px;
-}
-
 .profile {
   min-height: 100vh;
   padding: 9rem 1.5rem 4rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
-  gap: 3rem;
+  gap: 5.5rem;
   background: linear-gradient(135deg, var(--cream), #fff);
 }
 
@@ -156,13 +145,13 @@ textarea:focus-visible,
   line-height: 1.8;
 }
 
-.hero-section {
+.liat {
   display: flex;
-  gap: 0.75rem;
+  gap: 1rem;
 }
 
 .portofolio,
-.btn {
+.kontakaa {
   min-height: 2.75rem;
   padding: 0.7rem 1.5rem;
   display: inline-flex;
@@ -182,17 +171,17 @@ textarea:focus-visible,
 }
 
 .portofolio:hover,
-.btn:hover {
+.kontakaa:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 20px rgba(var(--ink), 0.16);
 }
 
-.btn:hover {
+.kontakaa:hover {
   background: var(--dark);
   color: #fff;
 }
 
-.btn {
+.kontakaa {
   background: transparent;
   color: var(--dark);
 }
@@ -200,8 +189,9 @@ textarea:focus-visible,
 .foto {
   position: relative;
   width: 28rem;
-  height: 28rem;
-  justify-self: start;
+  height: auto;
+  aspect-ratio: 1;
+  justify-self: auto;
   overflow: hidden;
   border: 0.75rem solid #fff;
   border-radius: 50%;
@@ -214,20 +204,6 @@ textarea:focus-visible,
   height: 100%;
   object-fit: cover;
 }
-
-.bulatbulat1,
-.bulatbulat2,
-.bulatbulat3 {
-  position: absolute;
-  width: 0.75rem;
-  height: 0.75rem;
-  border-radius: 50%;
-  background: var(--blue);
-}
-
-.bulatbulat1 { top: 20%; right: 7%; }
-.bulatbulat2 { right: 18%; bottom: 8%; }
-.bulatbulat3 { bottom: 19%; left: 8%; }
 
 #about,
 #dipelajari,
@@ -265,18 +241,6 @@ textarea:focus-visible,
   text-transform: uppercase;
 }
 
-#about .isi > h2,
-#dipelajari > h2,
-.judul h2 {
-  margin-bottom: 1.5rem;
-  font-size: 2.75rem;
-}
-
-#about .isi > p:not(.jdl) {
-  max-width: 52rem;
-  margin-bottom: 1rem;
-  color: rgba(var(--ink), 0.75);
-}
 
 .target,
 .sekil {
@@ -333,6 +297,10 @@ textarea:focus-visible,
   padding-inline: 1.5rem;
   background: var(--cream);
   text-align: center;
+}
+
+#dipelajari h2 {
+  margin-bottom: 2.75rem;
 }
 
 .kotakskil {
@@ -398,7 +366,7 @@ textarea:focus-visible,
   padding-block: 6rem;
 }
 
-.section-contact {
+.kontak {
   margin-bottom: 2rem;
   text-align: center;
 }
@@ -410,7 +378,7 @@ textarea:focus-visible,
   gap: 1.25rem;
 }
 
-.form-row {
+.isiform {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
@@ -472,7 +440,7 @@ textarea:focus-visible,
 .isifooter {
   padding-bottom: 2rem;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: 5fr  1fr;
   align-items: center;
   gap: 2rem;
 }
@@ -486,12 +454,7 @@ textarea:focus-visible,
   opacity: 0.7;
 }
 
-.link,
-.social {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-}
+
 
 .social {
   justify-content: flex-end;
@@ -557,18 +520,18 @@ textarea:focus-visible,
   padding: 1.5rem;
   border-left: 3px solid var(--light);
   border-radius: 0 1rem 1rem 0;
-  background: rgba(240, 239, 224, 0.55);
+  background:var(--dark) ;
 }
 
 .taun {
-  color: var(--blue);
+  color: var(--cream);
   font-size: 0.875rem;
   font-weight: 700;
 }
 
 .sakola,
 .timelentext .desc {
-  color: rgba(var(--ink), 0.7);
+  color: var(--cream);
 }
 
 .card,
